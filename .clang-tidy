@@ -1,0 +1,5 @@
+---
+Checks: '-*,clang-analyzer-core.*,readability-identifier-length'
+ExtraArgsBefore:
+  - '-fplugin=/home/jailuser/git/loader_sys.so'
+...
